@@ -1,33 +1,14 @@
-n = int(input("How many characters to preview? "))
-file = open("class-notes.txt", "r")
-print(file.read(n))
-print()
+file_read = open('Codingal.txt', 'r')
+print("File in Read Mode-")
+print(file_read.read())
+file_read.close()
 
-file = open("class-notes.txt", "r")
-lines = file.readlines()
-file.close()
-print("Total lines:", len(lines))
-for i in range (len(lines)):
-    print(i + 1, "->", lines[i].strip())
-    print()
+file_write = open('Codingal.txt', 'w')
+file_write.write("File in write made....")
+file_write.write("Hi! I am Penguin. I am 1 year old  ")
+file_write.close
 
-word = input("Skip lines starting with: ")
-file = open("class-notes.txt", "r")
-for line in file:
-    if line.startswith(word):
-        print("skip ->", line.strip())
-    else:
-        print("keep ->", line.strip())
-
-file.close()
-print()
-
-file = open("class-notes.txt", "r")
-lines = file.readlines()
-file.close()
-out = open("odd-lines.txt", "w")
-print("Total lines:", len(lines))
-for i in range (0, len(lines), 2):
-    out.write (lines[i])
-    out.close()
-    print("Odd lines saved to odd-line.txt")
+file_append = open('Codingal.txt', 'a')
+file_append.write("\n File in append made....")
+file_append.write("Hi! I am Penguin. I am 1 year old  ")
+file_append.close
