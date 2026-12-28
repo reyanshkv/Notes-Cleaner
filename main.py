@@ -1,14 +1,10 @@
-file_read = open('Codingal.txt', 'r')
-print("File in Read Mode-")
-print(file_read.read())
-file_read.close()
+file1 = open('Codingal.txt', 'r')
+file2 = open('CodingalUpdated.txt', 'w')
 
-file_write = open('Codingal.txt', 'w')
-file_write.write("File in write made....")
-file_write.write("Hi! I am Penguin. I am 1 year old  ")
-file_write.close
+for i in file1.readlines():
+    if not (line.startswith('Coding')):
+        print(line)
 
-file_append = open('Codingal.txt', 'a')
-file_append.write("\n File in append made....")
-file_append.write("Hi! I am Penguin. I am 1 year old  ")
-file_append.close
+file2.write(line)
+file2.close()
+file1.close()
